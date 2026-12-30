@@ -29,3 +29,7 @@ The project was initially started 3 months ago as of April 15th 2026, but at tha
 
 Since the moteus and its accessories are ~194 and the motor is 131.95 the subtotal will be ~325.95 CAD. I can remove 29$ for the CAN-FD to USB-C adapter since I only need one in the whole project this will leave us with ~269.95 CAD per motor. This price will not include the price for screws, 3d filament, inserts and bearings. Assuming that we were able to not get import fees (by shipping this to the US and picking it up there) we would get around ~196 USD or 269.65 CAD. For 12 actuators this is around 3235.8 CAD for the actuators.
 
+---
+# Weight
+
+The actuator weighed in at about 778g which is below the 800g limit. The actuator weight will be optimized over time to make it lighter if needed: I will reduce the infill on parts that do not require high density or structural integrity.
